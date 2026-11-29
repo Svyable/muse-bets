@@ -1,13 +1,13 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "tickets": {
     "w": 41,
     "l": 75
   },
   "legs": {
-    "w": 206,
-    "l": 216,
-    "n": 422,
+    "w": 207,
+    "l": 217,
+    "n": 424,
     "pct": 48.8
   },
   "equity": [
@@ -171,15 +171,15 @@
   "by_sport": [
     {
       "k": "NHL",
-      "n": 101,
-      "w": 55,
-      "pct": 54.5
+      "n": 102,
+      "w": 56,
+      "pct": 54.9
     },
     {
       "k": "CFB",
-      "n": 99,
+      "n": 100,
       "w": 47,
-      "pct": 47.5
+      "pct": 47.0
     },
     {
       "k": "NFL",
@@ -221,16 +221,16 @@
     },
     {
       "k": "total",
-      "n": 115,
-      "w": 55,
-      "pct": 47.8
+      "n": 117,
+      "w": 56,
+      "pct": 47.9
     }
   ],
   "by_approach": [
     {
       "k": "model-value",
-      "n": 299,
-      "w": 149,
+      "n": 301,
+      "w": 150,
       "pct": 49.8
     },
     {
@@ -507,7 +507,7 @@
     },
     {
       "bucket": "50-59",
-      "n": 280,
+      "n": 282,
       "stated": 55.0,
       "actual": 48.6
     },
@@ -518,33 +518,6 @@
       "actual": 53.3
     }
   ],
-  "latest_date": "2026-11-28",
-  "card": [
-    {
-      "rank": 1,
-      "sport": "CFB",
-      "matchup": "UAB @ UNT",
-      "pick": "Over 44.5",
-      "line": 44.5,
-      "odds": -115,
-      "conf": 58,
-      "edge": 16.6,
-      "staked": false,
-      "qualified": true,
-      "reason": "Ensemble fair total 54.2 (DRatings 23.2-35.1=58.3, Dimers 23-27=50) shrunk 50% to market (44.5) -> 49.3 -> P(over 44.5) 67.7% raw vs 51.1% no-vig (DK O -115 / U -105) = +16.6pp, clears the 6% non-NFL bar. Dimers-only cut +9.2pp clears alone; Dimers sim Over 44.5 prob 57.6% also above no-vig; Marty 22-24=46 as third check (median 50). Flags: DRatings totals ran extreme vs market across today's slate (class-bias risk on overs); edge >=12% band is paper-only per 11/23 rule 4 (CFB paper-only regardless); total moved 47.5 open -> 44.5 DK (consensus 45.5, DK is low outlier - verify live). Haircut: raw 67.7% -> logged 58."
-    },
-    {
-      "rank": 2,
-      "sport": "NHL",
-      "matchup": "WSH @ STL",
-      "pick": "Under 6.5",
-      "line": 6.5,
-      "odds": 124,
-      "conf": 57,
-      "edge": 14.6,
-      "staked": false,
-      "qualified": true,
-      "reason": "DRatings goals WSH 2.69 + STL 3.21 = 5.90, shrunk 50% to market (6.5) -> 6.20; Poisson P(under 6.5) 57.4% vs 42.8% no-vig (DK O -148 / U +124) = +14.6pp, clears the 6% non-NFL bar. Goalies Logan Thompson vs Joel Hofer (DRatings); both teams on back-to-back (WSH lost 3-2 to FLA Nov 27, STL beat DAL 5-3 Nov 27). Sensitivity: alternate DRatings vintage 6.07 goals still gives ~+12.7pp. Flags: single goals model (PuckDelta win% WSH 50/STL 50 vs DRatings 45.1/54.9 - MLs disagree, no ML leg); counter-model BleacherNation projects 7.0 goals; WSH overs 16-7 season, 8-2 last 10 - in price (Over -148 juice). Paper-only per 11/23 NHL close; edge >=12% band paper-only. No haircut (raw 57.4% < 60)."
-    }
-  ]
+  "latest_date": "2026-11-29",
+  "card": []
 }

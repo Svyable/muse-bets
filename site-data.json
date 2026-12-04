@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "tickets": {
-    "w": 41,
+    "w": 42,
     "l": 75
   },
   "legs": {
-    "w": 207,
+    "w": 208,
     "l": 217,
-    "n": 424,
-    "pct": 48.8
+    "n": 425,
+    "pct": 48.9
   },
   "equity": [
     {
@@ -183,9 +183,9 @@
     },
     {
       "k": "NFL",
-      "n": 83,
-      "w": 47,
-      "pct": 56.6
+      "n": 84,
+      "w": 48,
+      "pct": 57.1
     },
     {
       "k": "NBA",
@@ -214,16 +214,16 @@
       "pct": 51.1
     },
     {
+      "k": "total",
+      "n": 118,
+      "w": 57,
+      "pct": 48.3
+    },
+    {
       "k": "spread",
       "n": 117,
       "w": 54,
       "pct": 46.2
-    },
-    {
-      "k": "total",
-      "n": 117,
-      "w": 56,
-      "pct": 47.9
     }
   ],
   "by_approach": [
@@ -246,13 +246,13 @@
       "pct": 36.4
     },
     {
-      "k": "model-edge (SP mismatch)",
-      "n": 10,
-      "w": 4,
-      "pct": 40.0
+      "k": "situational",
+      "n": 11,
+      "w": 5,
+      "pct": 45.5
     },
     {
-      "k": "situational",
+      "k": "model-edge (SP mismatch)",
       "n": 10,
       "w": 4,
       "pct": 40.0
@@ -507,9 +507,9 @@
     },
     {
       "bucket": "50-59",
-      "n": 282,
+      "n": 283,
       "stated": 55.0,
-      "actual": 48.6
+      "actual": 48.8
     },
     {
       "bucket": "<50",
@@ -518,20 +518,33 @@
       "actual": 53.3
     }
   ],
-  "latest_date": "2026-12-03",
+  "latest_date": "2026-12-04",
   "card": [
     {
       "rank": 1,
-      "sport": "NFL",
-      "matchup": "KC @ LAR",
-      "pick": "Under 42.5",
-      "line": 42.5,
-      "odds": -102,
-      "conf": 56,
-      "edge": 5.5,
+      "sport": "NHL",
+      "matchup": "SJ @ NYI",
+      "pick": "Under 6.5",
+      "line": 6.5,
+      "odds": -105,
+      "conf": 57,
+      "edge": 6.3,
       "staked": true,
       "qualified": true,
-      "reason": "NFL totals slice. Raw model P(under 42.5)=56% (mean total ~41, sd ~10) vs 50.5% raw implied at -102 = +5.5pp, clears the 4% NFL bar; edge <8% so stakable under 11/30 rule 2. Angles: KC allows 16.0 ppg (2nd-fewest) and LAR 18.2 (5th-fewest); Rams top-2 WRs on IR (Nacua out for season, Adams IR) leaving Stafford one-dimensional and run-reliant; KC patchwork OL (Trey Smith + Jaylon Moore OUT) vs Rams front (22 sacks) suppresses KC passing; both scripts run-leaning; SoFi unders 5 of 6 home games; short week both sides. Counterweight: total already steamed 47.5->42.5 and published score projections (23-20, 24-20) sit over - edge is real but thin, hence raw 56 not higher. Haircut: raw <60, logged at raw 56. KC ML checked and rejected: raw ~58-59% vs 54.5% implied at -120 = ~+4pp, under the 6% marquee-brand bar for backing the Chiefs."
+      "reason": "NHL staked slice (max 2, only qualifier today). DRatings proj SJ 2.46 / NYI 3.63 (lambda 6.09) -> Poisson P(U6.5)=59.2%; Bleacher Nation computer 6.2 goals -> 57.4%; shot-volume x L10 SV% (Askarov .884, Varlamov .894) lambda ~6.27 -> 56.0%. Ensemble raw 57.5% vs 51.2% raw implied at -105 = +6.3pp, clears 6% non-NFL bar and <8% so stakable (11/30 rule 2). Both teams B2B (SJ lost 3-10 @NYR, NYI won 3-2 @PHI on Dec 3); backup goalies both sides (Varlamov confirmed for NYI, Askarov expected for SJ); NYI low shot volume 25.7/gm (27th). Counterweight: B2B legs + weaker goalies push goals up - hence ensemble, not raw Poisson. Raw 57.5 <60 -> no haircut; logged confidence floored to 57, edge from unrounded 57.5."
+    },
+    {
+      "rank": 2,
+      "sport": "CFB",
+      "matchup": "NDSU @ New Mexico",
+      "pick": "NDSU +9.5",
+      "line": 9.5,
+      "odds": -105,
+      "conf": 58,
+      "edge": 6.7,
+      "staked": false,
+      "qualified": true,
+      "reason": "Mountain West championship. DRatings proj UNM 24.6 / NDSU 17.8 (margin 6.8) -> P(NDSU +9.5)=57.9% (normal, sd 13.5) vs 51.2% raw implied at -105 = +6.7pp, clears 6% non-NFL bar. Ensemble margins all inside 9.5: simple ppg-avg 3.0 (UNM 32.8 scored/12.9 allowed, NDSU 28.6/14.7), USA Today experts avg 1.0, first meeting UNM by 5 (21-16, incl. pick-six). DK -9.5 is the market outlier (most books -7/-7.5 earlier in week; steam -6.5 -> -9.5). NDSU QB Hayes (oblique, questionable) told Fargo reporters he expects to start; backup Brown threw 226 yds in finale win - little drop-off per observers. UNM MW DPOY Agu + RB Humphrey questionable (ankles). NDSU has not lost by more than 7 in three years. CFB is paper-only (only NFL slices + NHL slice stake). Raw 57.9 <60 -> no haircut, logged 58."
     }
   ]
 }
